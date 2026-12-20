@@ -1,0 +1,96 @@
+{
+  "slug": "oracion_paz_confianza_diaria",
+  "title": "Oración guiada para encontrar paz y confiar en Dios",
+  "profile": "religioso",
+  "mode": "long",
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+
+
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "Antes de empezar, busca un lugar tranquilo. Siéntate con la espalda cómoda, apoya las manos sobre las piernas y cierra los ojos, si lo deseas. Este es un momento solo para ti y para Dios.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_zoom_in"
+    },
+    {
+      "id": 2,
+      "narration": "Respira hondo por la nariz, despacio. Sostén el aire un instante. Y suéltalo lentamente por la boca. Una vez más. Inhala paz, y exhala todo lo que hoy te pesa.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "subtle_breathing_zoom"
+    },
+    {
+      "id": 3,
+      "narration": "Dios sabe cómo ha sido tu día. Conoce tus cansancios, tus pendientes y esas preocupaciones que no dijiste en voz alta. No tienes que fingir ni explicar nada. Puedes venir tal como estás.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_pan_right"
+    },
+    {
+      "id": 4,
+      "narration": "La Biblia dice: «Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar». Descanso. No un esfuerzo más, sino un respiro verdadero para tu alma.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "gentle_drift_up"
+    },
+    {
+      "id": 5,
+      "narration": "Ahora, en silencio, imagina que pones cada preocupación en sus manos, una por una. El trabajo, la familia, la salud, el futuro. No tienes que resolverlo todo esta noche. Basta con entregarlo.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "subtle_breathing_zoom"
+    },
+    {
+      "id": 6,
+      "narration": "Repite conmigo, en tu corazón: Señor, hoy descanso en ti. Tú conoces mi camino. Tú me sostienes.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_zoom_in"
+    },
+    {
+      "id": 7,
+      "narration": "Dice el Salmo cuarenta y seis: «Estad quietos, y conoced que yo soy Dios». Quietud no significa que todo esté resuelto, sino que puedes confiar aunque todavía no entiendas.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_pan_right"
+    },
+    {
+      "id": 8,
+      "narration": "Quédate unos segundos en silencio. Deja que tu cuerpo se afloje: los hombros, la frente, la mandíbula, las manos. Cada respiración te devuelve un poco de calma.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "subtle_breathing_zoom"
+    },
+    {
+      "id": 9,
+      "narration": "Filipenses nos recuerda: «Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús». Su paz no depende de tus circunstancias; te sostiene aun en medio de ellas.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_zoom_in"
+    },
+    {
+      "id": 10,
+      "narration": "Ahora da gracias por tres cosas sencillas de hoy. Quizá un café caliente, un mensaje amable, un rato de descanso. La gratitud abre una ventana en las horas difíciles y deja entrar la luz.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "gentle_drift_up"
+    },
+    {
+      "id": 11,
+      "narration": "Pide también por quienes amas. Nómbralos despacio, uno a uno, y ponlos bajo su cuidado. Tú no tienes que protegerlos de todo; hay un amor más grande que vela por ellos y por ti.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_pan_right"
+    },
+    {
+      "id": 12,
+      "narration": "Isaías dice: «Tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera, porque en ti ha confiado». Que tu mente descanse en esa promesa.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "subtle_breathing_zoom"
+    },
+    {
+      "id": 13,
+      "narration": "Termina con una oración sencilla. Padre, gracias por este día. Perdona lo que hice mal y dame fuerzas para lo que viene. Cuida mi casa, mi familia y mi corazón. Enséñame a confiar, también cuando no entiendo. Amén.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "slow_zoom_in"
+    },
+    {
+      "id": 14,
+      "narration": "Respira una última vez. Lleva esta paz contigo mientras descansas o continúas tu día. Puedes volver aquí cada vez que lo necesites. Dios te acompaña. Amén.",
+      "image_file": "oracion_confianza_luz_noche.jpg",
+      "animation": "gentle_drift_up"
+    }
+  ]
+}

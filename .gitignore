@@ -1,0 +1,36 @@
+# Entorno y caché
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secretos (nunca versionar .env real, credenciales ni tokens de Google/YouTube)
+.env
+.env.*
+!.env.example
+youtube_client_secret.json
+.youtube_token.json
+.youtube_token.json.tmp
+client_secret*.json
+
+# Salidas de render, caché TTS y logs
+output/
+cache/
+*.log
+
+# Medios pesados del usuario (GIF/imágenes/música): se quedan en local
+assets/*/images/*.gif
+assets/*/images/*.jpg
+assets/*/images/*.jpeg
+assets/*/images/*.png
+assets/*/images/*.webp
+assets/*/music/
+
+# Informes de diagnóstico generados por la app
+self_test.txt
+error_inicio.txt
+
+# Empaquetado de la app de escritorio
+build/
+dist/

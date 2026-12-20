@@ -1,0 +1,9 @@
+# Dependencias directas del pipeline (versiones verificadas en .venv)
+edge-tts==7.4.2
+httpx==0.29.0
+python-dotenv==1.2.4
+requests==2.34.2
+
+# Generador procedural de GIFs (assets/religioso/images/generar_gifs_salmo23.py)
+numpy==2.5.5
+pillow==13.0.0

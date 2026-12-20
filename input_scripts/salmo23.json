@@ -1,0 +1,106 @@
+{
+  "slug": "salmo_23_pastor",
+  "title": "Salmo 23: la calma que necesitas hoy",
+  "profile": "religioso",
+  "psalm": "Salmo 23",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "Hay días en que el corazón va deprisa y no encuentra dónde descansar.",
+      "image_file": "01_ciudad_penumbra_azul.gif",
+      "image_prompt": "Composición vertical 9:16 de una ventana vista desde dentro de una habitación en penumbra, con una ciudad difuminada a lo lejos en la hora azul del anochecer. Luz fría y suave, paleta de azules profundos y grises, atmósfera de cansancio sereno, gran espacio vacío en la parte superior, estética cinematográfica sobria, sin texto.",
+      "animation": "slow_zoom_in",
+      "motion_notes": "Acercamiento muy lento hacia la ventana durante toda la escena. Las luces de la ciudad lejana parpadean casi imperceptiblemente. Entrada con fundido desde negro."
+    },
+    {
+      "id": 2,
+      "narration": "Para esos días, David escribió un salmo, y lo hizo siendo pastor.",
+      "image_file": "02_pastor_amanecer.gif",
+      "image_prompt": "Composición vertical 9:16 de la silueta de un joven pastor con un cayado, de pie en una colina al amanecer, con un rebaño pequeño disperso en la ladera. Luz dorada baja y suave, niebla ligera en el valle, paleta de ocres, dorados y verdes apagados, atmósfera cálida y contemplativa, sin texto.",
+      "animation": "slow_pan_right",
+      "motion_notes": "Desplazamiento horizontal lento de izquierda a derecha, descubriendo el rebaño. La niebla se desplaza muy despacio. Transición por fundido encadenado suave."
+    },
+    {
+      "id": 3,
+      "narration": "«El Señor es mi pastor; nada me faltará.»",
+      "image_file": "03_pastor_ovejas_luz.gif",
+      "image_prompt": "Composición vertical 9:16 de un pastor visto de espaldas, caminando entre sus ovejas por una pradera con rayos de sol dorado que atraviesan una bruma tenue. El pastor ocupa el tercio inferior y el cielo abierto el resto. Paleta cálida de oro, verde salvia y crema, ambiente de paz y protección, sin texto.",
+      "animation": "subtle_breathing_zoom",
+      "motion_notes": "Zoom que entra y sale apenas un 2 % en ciclo lento, como una respiración. Los rayos de luz se intensifican y atenúan con suavidad. Se mantiene la imagen sin cortes."
+    },
+    {
+      "id": 4,
+      "narration": "«En lugares de delicados pastos me hará descansar; junto a aguas de reposo me pastoreará.»",
+      "image_file": "04_agua_reposo_pradera.gif",
+      "image_prompt": "Composición vertical 9:16 de un arroyo tranquilo que serpentea por una pradera verde, con el agua como un espejo que refleja un cielo rosado y dorado. Hierba alta en primer plano, colinas suaves al fondo, luz de atardecer suave, paleta de verdes tiernos, rosas pálidos y azules claros, atmósfera de descanso profundo, sin texto.",
+      "animation": "gentle_drift_up",
+      "motion_notes": "Cámara que asciende muy despacio desde la hierba hacia el cielo reflejado. Pequeñas ondas se mueven en la superficie del agua. Fundido encadenado largo al terminar."
+    },
+    {
+      "id": 5,
+      "narration": "Fíjate: lo primero que hace un buen pastor es darte reposo.",
+      "image_file": "05_oveja_descansando.gif",
+      "image_prompt": "Composición vertical 9:16 en primer plano de una oveja descansando tumbada sobre la hierba, con luz dorada de la tarde que perfila la lana, fondo desenfocado de colinas verdes. Profundidad de campo corta, paleta cálida de crema, oro y verde suave, atmósfera de ternura y calma, sin texto.",
+      "animation": "slow_zoom_in",
+      "motion_notes": "Acercamiento lento y continuo hacia el rostro de la oveja. Un leve movimiento de respiración en el cuerpo. Sin cortes bruscos."
+    },
+    {
+      "id": 6,
+      "narration": "«Confortará mi alma; me guiará por sendas de justicia, por amor de su nombre.»",
+      "image_file": "06_sendero_amanecer.gif",
+      "image_prompt": "Composición vertical 9:16 de un sendero de tierra que asciende suavemente entre colinas hacia un amanecer luminoso. El camino se pierde en el horizonte, con el sol naciendo entre nubes ligeras. Luz dorada y rosada, sombras largas y suaves, paleta de ocres, dorados y azules claros, atmósfera de esperanza serena, sin texto.",
+      "animation": "slow_zoom_in",
+      "motion_notes": "Avance lento por el camino hacia la luz del horizonte, con ligero aumento del brillo del sol. Transición por fundido encadenado cálido."
+    },
+    {
+      "id": 7,
+      "narration": "«Aunque ande en valle de sombra de muerte, no temeré mal alguno, porque tú estarás conmigo.»",
+      "image_file": "07_valle_sombra_luz.gif",
+      "image_prompt": "Composición vertical 9:16 de un valle estrecho y oscuro entre montañas, con niebla baja y una única luz cálida y suave que se filtra desde el fondo iluminando un pequeño sendero. Paleta de azules profundos y grises con un acento dorado en el centro, atmósfera de recogimiento y confianza, nada sombrío ni amenazante, sin texto.",
+      "animation": "gentle_drift_up",
+      "motion_notes": "Cámara que avanza y asciende muy lentamente hacia la luz del fondo. La niebla se mueve despacio. La luz dorada gana intensidad de forma casi imperceptible."
+    },
+    {
+      "id": 8,
+      "narration": "El salmo no promete que no habrá valles. Promete algo mejor: que no los cruzarás solo.",
+      "image_file": "08_dos_siluetas_camino.gif",
+      "image_prompt": "Composición vertical 9:16 de dos siluetas caminando juntas, una grande y una pequeña, por un camino entre colinas al atardecer, de espaldas a cámara, recortadas contra un cielo dorado y malva. Luz cálida y envolvente, paleta de dorados, malvas y verdes oscuros, atmósfera de compañía y ternura, sin texto.",
+      "animation": "slow_pan_right",
+      "motion_notes": "Travelling lateral lento acompañando a las dos figuras. El cielo cambia casi imperceptiblemente de dorado a malva. Fundido encadenado suave."
+    },
+    {
+      "id": 9,
+      "narration": "«Tu vara y tu cayado me infundirán aliento.» Una mano que guía, y otra que protege.",
+      "image_file": "09_cayado_luz_cielo.gif",
+      "image_prompt": "Composición vertical 9:16 de un cayado de pastor de madera clavado en la hierba, en primer plano, con el cielo del atardecer detrás en tonos dorados y salmón, y ovejas tranquilas al fondo desenfocadas. Luz lateral cálida que resalta la textura de la madera, paleta de dorados, verdes y marrones suaves, atmósfera de protección serena, sin texto.",
+      "animation": "subtle_breathing_zoom",
+      "motion_notes": "Respiración lenta de zoom sobre el cayado. Pequeñas motas de polvo dorado flotan en el aire. Sin cortes bruscos."
+    },
+    {
+      "id": 10,
+      "narration": "«Aderezas mesa delante de mí; mi copa está rebosando.» Incluso ahí hay gracia.",
+      "image_file": "10_mesa_luz_calida.gif",
+      "image_prompt": "Composición vertical 9:16 de una mesa de madera sencilla junto a una ventana, con pan, una copa de vino rebosante y una vela encendida, bañada por luz cálida de última hora de la tarde. Ambiente íntimo y acogedor, profundidad de campo corta, paleta de ámbar, marrones y dorados, atmósfera de gratitud, sin texto.",
+      "animation": "slow_zoom_in",
+      "motion_notes": "Acercamiento lento hacia la copa y la vela. La llama titila suavemente y la luz de la ventana respira. Fundido encadenado."
+    },
+    {
+      "id": 11,
+      "narration": "«Ciertamente el bien y la misericordia me seguirán todos los días de mi vida.»",
+      "image_file": "11_campo_dorado_atardecer.gif",
+      "image_prompt": "Composición vertical 9:16 de un campo dorado ondulando suavemente con el viento bajo un cielo amplio de atardecer, con un camino que lo atraviesa hacia el horizonte. Luz dorada y rosada, nubes finas iluminadas desde abajo, paleta de oro, rosa pálido y azul suave, atmósfera de plenitud y gratitud, sin texto.",
+      "animation": "slow_pan_right",
+      "motion_notes": "Desplazamiento horizontal lento sobre el campo. Las espigas se mecen con un viento muy suave. El cielo se va encendiendo con el atardecer."
+    },
+    {
+      "id": 12,
+      "narration": "Hoy, cuando algo te inquiete, respira hondo y repite despacio: «El Señor es mi pastor». Una frase, un respiro, y sigue caminando.",
+      "image_file": "12_amanecer_horizonte_calma.gif",
+      "image_prompt": "Composición vertical 9:16 de un horizonte amplio al amanecer sobre un mar en calma, con el sol naciendo y su reflejo dorado sobre el agua, cielo abierto con nubes suaves y grandes espacios libres. Paleta sobria de azules, dorados y rosas pálidos, atmósfera de paz profunda y esperanza, sin texto.",
+      "animation": "slow_zoom_out",
+      "motion_notes": "Alejamiento muy lento que abre el encuadre, revelando todo el horizonte. El brillo del sol aumenta de forma gradual. Cierre con fundido lento a negro."
+    }
+  ]
+}

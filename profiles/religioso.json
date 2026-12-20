@@ -1,0 +1,22 @@
+{
+  "display_name": "Religioso / oraciones (español)",
+  "description": "Voz grave y pausada para oraciones, salmos y meditaciones cristianas.",
+  "tts_provider": "edge",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "-8%",
+  "pitch": "-6Hz",
+  "elevenlabs_voice_id": "nPczCjzI2devNBz1zQrb",
+  "elevenlabs_model_id": "eleven_multilingual_v2",
+  "stability": 0.65,
+  "similarity_boost": 0.70,
+  "style": 0.0,
+  "openai_model": "gpt-4o-mini-tts",
+  "openai_voice": "onyx",
+  "voice_instructions": "Habla en español con voz grave, serena, cercana y reflexiva, como un narrador de historias bíblicas en YouTube. Pausas naturales y firmeza, sin sonar robótico.",
+  "audio_eq": "bass=g=6:f=100:w=0.65,treble=g=-3:f=4200:w=0.8",
+  "youtube_tags": ["oración", "oración de la mañana", "fe en Dios", "Salmos", "meditación cristiana", "paz interior"],
+  "youtube_hashtags": ["#oracion", "#fe", "#Dios", "#meditacion"],
+  "youtube_cta": "Suscríbete para más oraciones y meditaciones cristianas.",
+  "youtube_excerpt_prefix": "🙏 ",
+  "youtube_category_id": "22"
+}

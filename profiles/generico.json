@@ -1,0 +1,20 @@
+{
+  "display_name": "Voz neutra (español)",
+  "description": "Perfil neutro para cualquier temática: cocina, historia, tutoriales, motivación, etc.",
+  "tts_provider": "edge",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-4%",
+  "pitch": "-2Hz",
+  "elevenlabs_voice_id": "nPczCjzI2devNBz1zQrb",
+  "elevenlabs_model_id": "eleven_multilingual_v2",
+  "stability": 0.65,
+  "similarity_boost": 0.70,
+  "style": 0.0,
+  "openai_model": "gpt-4o-mini-tts",
+  "openai_voice": "onyx",
+  "voice_instructions": "Habla en español con voz clara, natural y cercana, con ritmo pausado y buena pronunciación. Tono neutro y profesional, sin exagerar la entonación.",
+  "audio_eq": "highpass=f=70,bass=g=2.5:f=110:w=0.7,treble=g=-1.5:f=4500:w=0.8",
+  "tts_fallback": ["edge"],
+  "tts_max_attempts": 3,
+  "youtube_category_id": "22"
+}
